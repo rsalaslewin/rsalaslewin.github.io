@@ -10,7 +10,7 @@ redirect_from:
 <p>You can download a copy of my CV <a href="/files/CV_Rocio_Salas-Lewin.pdf">here</a>.</p>
 
 <iframe 
-  src="https://rsalaslewin.github.io/files/CV_Rocio_Salas-Lewin.pdf" 
+  src="https://rsalaslewin.github.io/files/CV_Salas-Lewin.pdf" 
   width="80%" 
   height="800px" 
   style="border: none;">
